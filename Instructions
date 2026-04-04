@@ -1,0 +1,9 @@
+Magic Wand - Instructions
+Requirements:
+- Home Assistant
+- ESPHome (installed inside Home Assistant)
+- Voice Assistant (inside Home Assistant)
+   - More information in the Voice Assistant Document.
+- Google Translate (inside Home Assisatnt)
+   - More information in the Voice Assistant Document.
+- 
