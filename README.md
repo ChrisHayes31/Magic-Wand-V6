@@ -1,5 +1,5 @@
 # Magic-Wand-V6
-
+![3d image](3d_image_handle_v1.png)
 ESPHome device to control Home Assistant device via Voice Assistant
 Concept:
 Create a hand held device that responds to Voice Command and responds with speech on the speaker.
