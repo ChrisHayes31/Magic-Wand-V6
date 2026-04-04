@@ -6,4 +6,8 @@ Requirements:
    - More information in the Voice Assistant Document.
 - Google Translate (inside Home Assisatnt)
    - More information in the Voice Assistant Document.
-- 
+
+Setup:
+- Home Assistant.
+  Install Home Assistant on a PC (there are many forms of Home Assistant so choose the one that best suits your needs.
+  The Home Assistant installation for this project is a Dell Small form factor I7,
